@@ -2,6 +2,29 @@
 
 A multi-user document Q&A app. Upload PDFs, Word documents, or text files, ask natural-language questions, and get answers streamed in real time with inline citations pointing back to the exact source passage and page.
 
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</p>
+
+## Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/01-sign-in.png" alt="Sign in (JWT auth)"/><br/><sub><b>Sign in (JWT auth)</b></sub></td><td width="50%"><img src="docs/screenshots/02-document-library.png" alt="Document library"/><br/><sub><b>Document library</b></sub></td></tr>
+<tr><td width="50%"><img src="docs/screenshots/03-chat-with-citations.png" alt="Streamed answers with citations"/><br/><sub><b>Streamed answers with citations</b></sub></td></tr>
+</table>
+
+<sub>Screenshots are rendered from the real UI using sample demo data.</sub>
+
+
 ## Architecture
 
 ```
